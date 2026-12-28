@@ -1,0 +1,62 @@
+.title{
+    font-size: 50px;
+    font-weight: bold;
+    letter-spacing: 10px;
+    margin-bottom: 30px;
+    border-radius: 10px;
+}
+
+.tag-line{
+    font-size: 20px;
+    font-weight: bold;
+    letter-spacing: 10px;
+}
+.card{
+    display: flex;
+    justify-content: center;
+    
+    
+   
+   
+}
+.card p{
+    background-color: aquamarine;
+    margin: 20px;
+     padding: 10px;
+     border-radius: 10px;
+    }
+
+.card p:first-child{
+    
+}
+
+.definition{
+    font-size: 28px;
+    color: rgb(17, 122, 187);
+    font-weight: 600;
+    letter-spacing: 2px;
+}
+
+.def-desc{
+    font-size: 18px;
+    color: rgb(41, 144, 235);
+    text-align: justify;
+    max-width: 700px;
+    padding: 10px;
+    background-color: aquamarine;
+    border-radius: 8px;
+    border: 1px solid black;
+    margin-top: 5px;
+
+}
+.def-desc:hover{
+    background-color: black;
+    color: white;
+    transform: translate(1);
+    border: 5px solid white;
+}
+
+.definition span{
+    color: blueviolet;
+    font-size: 27px;
+}
